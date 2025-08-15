@@ -1,0 +1,60 @@
+object Form1: TForm1
+  Left = 840
+  Height = 610
+  Top = 126
+  Width = 925
+  Caption = 'Form1'
+  ClientHeight = 610
+  ClientWidth = 925
+  Menu = MainMenu1
+  LCLVersion = '4.0.0.4'
+  OnCreate = FormCreate
+  object Image1: TImage
+    Left = 48
+    Height = 496
+    Top = 40
+    Width = 672
+    OnMouseDown = Image1MouseDown
+    OnMouseMove = Image1MouseMove
+    OnMouseUp = Image1MouseUp
+  end
+  object Label1: TLabel
+    Left = 782
+    Height = 15
+    Top = 252
+    Width = 25
+    Caption = 'teste'
+    OnClick = Label1Click
+  end
+  object Label2: TLabel
+    Left = 787
+    Height = 15
+    Top = 307
+    Width = 27
+    Caption = 'Acao'
+  end
+  object MainMenu1: TMainMenu
+    Left = 780
+    Top = 103
+    object MenuItem1: TMenuItem
+      Caption = 'Desenho'
+      OnClick = MenuItem1Click
+      object MenuItem2: TMenuItem
+        Caption = 'Livre'
+        OnClick = MenuItem2Click
+      end
+      object MenuItem3: TMenuItem
+        Caption = 'Retas'
+        OnClick = MenuItem3Click
+      end
+      object MenuItem4: TMenuItem
+        Caption = 'Retas com equacao'
+        OnClick = MenuItem4Click
+      end
+      object MenuItem5: TMenuItem
+        Caption = 'Circulo'
+        OnClick = MenuItem5Click
+      end
+    end
+  end
+end
